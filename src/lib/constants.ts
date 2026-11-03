@@ -148,8 +148,8 @@ export const PHOTO_DIVIDER_1 = {
 export const TEAM = {
   title: "Conheça a equipe que vai cuidar do seu projeto",
   groupPhoto: {
-    src: "/images/team/time-completo.jpg",
-    alt: "Equipe completa do E21",
+    src: "/images/estudio-recepcao.webp",
+    alt: "Recepção do Estúdio E21, em Brasília",
   },
   members: [
     {
@@ -166,11 +166,6 @@ export const TEAM = {
       name: "Ana Clara",
       role: "Roteirista Sênior",
       src: "/images/team/ana-clara.jpg",
-    },
-    {
-      name: "Nathalia",
-      role: "Editora de Vídeos e Filmmaker",
-      src: "/images/team/nathalia.jpg",
     },
     {
       name: "Giovana",
