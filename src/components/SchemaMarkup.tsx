@@ -35,7 +35,6 @@ export default function SchemaMarkup() {
       { "@type": "State", name: "Distrito Federal" },
       { "@type": "Country", name: "Brasil" },
     ],
-    priceRange: "R$ 15.000 - R$ 30.000",
     foundingDate: "2024",
     founders: [
       { "@type": "Person", name: "Eduardo Vinícius" },
@@ -66,38 +65,6 @@ export default function SchemaMarkup() {
       "@type": "MedicalAudience",
       audienceType: "Médicos",
     },
-    offers: [
-      {
-        "@type": "Offer",
-        name: "E21 MED, Aceleração",
-        description:
-          "3 meses focados na fundação. Inclui consultoria de branding, sessão de fotos, posicionamento, identidade visual, roteiros, gravação e edição mensal.",
-        price: "15000",
-        priceCurrency: "BRL",
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          price: "15000",
-          priceCurrency: "BRL",
-          description:
-            "À vista. Parcelado: R$ 6.000 entrada + 3x R$ 4.000 = R$ 18.000",
-        },
-      },
-      {
-        "@type": "Offer",
-        name: "E21 MED, Jornada Completa",
-        description:
-          "6 meses completos. Inclui fundação e escalonamento com tráfego pago, funil de conversão e episódio de podcast.",
-        price: "25000",
-        priceCurrency: "BRL",
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          price: "25000",
-          priceCurrency: "BRL",
-          description:
-            "À vista. Parcelado: R$ 6.000 entrada + 6x R$ 4.000 = R$ 30.000",
-        },
-      },
-    ],
   };
 
   const websiteSchema = {

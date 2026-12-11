@@ -13,7 +13,7 @@ export default function TermosDeContratacao() {
     <LegalLayout title="Termos de Contratação">
       <h1>Termos de Contratação</h1>
       <p className="updated">
-        <strong>Última atualização:</strong> 21 de maio de 2026
+        <strong>Última atualização:</strong> 11 de dezembro de 2026
       </p>
 
       <p>
@@ -32,29 +32,10 @@ export default function TermosDeContratacao() {
         formalizada entre o E21 e o <strong>Contratante</strong>.
       </p>
 
-      <h2>2. Modalidades</h2>
-      <p>O Serviço pode ser contratado em duas modalidades:</p>
-
-      <h3>2.1 Aceleração (3 meses)</h3>
-      <ul>
-        <li>Foco: Fase 1 de construção de fundação</li>
-        <li>
-          Investimento: R$ 6.000,00 de entrada + 3 parcelas de R$ 4.000,00 ou
-          R$ 15.000,00 à vista
-        </li>
-      </ul>
-
-      <h3>2.2 Jornada Completa (6 meses)</h3>
-      <ul>
-        <li>Foco: Fase 1 + Fase 2 (construção e exponenciação)</li>
-        <li>
-          Investimento: R$ 6.000,00 de entrada + 6 parcelas de R$ 4.000,00 ou
-          R$ 25.000,00 à vista
-        </li>
-      </ul>
+      <h2>2. Investimento</h2>
       <p>
-        Valores e condições podem ser ajustados conforme proposta comercial
-        específica.
+        Escopo, prazo, investimento e condições de pagamento são definidos
+        na proposta comercial e no contrato específico de cada Contratante.
       </p>
 
       <h2>3. Forma de contratação</h2>
@@ -62,7 +43,7 @@ export default function TermosDeContratacao() {
       <ul>
         <li>Aceitação da proposta comercial</li>
         <li>Assinatura de contrato específico</li>
-        <li>Pagamento da entrada de implementação</li>
+        <li>Pagamento da primeira parcela prevista no contrato</li>
       </ul>
       <p>
         A simples candidatura via formulário do Site não configura
@@ -70,23 +51,10 @@ export default function TermosDeContratacao() {
       </p>
 
       <h2>4. Forma de pagamento</h2>
-      <ul>
-        <li>
-          <strong>Entrada de implementação:</strong> paga no início, antes do
-          começo dos trabalhos
-        </li>
-        <li>
-          <strong>Parcelas:</strong> mensais, com vencimento na data acordada
-          em contrato
-        </li>
-        <li>
-          <strong>À vista:</strong> desconto conforme tabela vigente
-        </li>
-        <li>
-          Formas de pagamento: PIX, boleto, cartão de crédito (sujeito a
-          taxas), conforme combinado
-        </li>
-      </ul>
+      <p>
+        Valores, vencimentos e formas de pagamento seguem o contrato
+        específico de cada Contratante.
+      </p>
 
       <h2>5. Política de Reembolso</h2>
       <p>
@@ -207,7 +175,7 @@ export default function TermosDeContratacao() {
 
       <h2>12. Vigência e rescisão</h2>
       <p>
-        O contrato vigora pelo prazo da modalidade contratada (3 ou 6 meses).
+        O contrato vigora pelo prazo definido no contrato específico.
         A rescisão antecipada pelas partes seguirá as cláusulas do contrato
         específico, observado o disposto na cláusula 5.
       </p>
